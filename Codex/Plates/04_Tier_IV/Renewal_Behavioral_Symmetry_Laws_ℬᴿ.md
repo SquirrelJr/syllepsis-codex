@@ -30,7 +30,7 @@ behavioral invariants that remain true under Renewal transformation.
 The Behavioral Symmetry Laws are defined as:
 
 $$
-\mathcal{B}^{R} = \{ \text{invariants},\; \text{couplings},\; \text{allowed symmetries},\; \text{forbidden antisymmetries} \}
+\mathcal{B}^{R} = \lbrace \text{invariants}, \quad \text{couplings}, \quad \text{allowed symmetries}, \quad \text{forbidden antisymmetries} \rbrace
 $$
 
 Behavior emerges from which symmetries remain conserved  
@@ -175,7 +175,7 @@ $$
 and
 
 $$
-\langle a,\; \Pi^{R}(a) \rangle \ge 0
+\langle a, \Pi^{R}(a) \rangle \geq 0
 $$
 
 Behavior must be:
